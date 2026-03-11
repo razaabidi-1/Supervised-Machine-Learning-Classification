@@ -1,0 +1,16 @@
+{
+  "dataset": "Breast Cancer Wisconsin Diagnostic",
+  "sample_count": 569,
+  "feature_count": 30,
+  "target_names": [
+    "malignant",
+    "benign"
+  ],
+  "class_distribution": {
+    "1": 357,
+    "0": 212
+  },
+  "train_size": 455,
+  "test_size": 114,
+  "best_model": "logistic_regression"
+}
